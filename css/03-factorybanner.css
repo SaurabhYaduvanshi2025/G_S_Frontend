@@ -1,0 +1,146 @@
+.factory-section {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+}
+
+.factory-track {
+    display: flex;
+    width: 200%;
+    /* Kyunki 2 images hain */
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.f-slide {
+    width: 50%;
+    /* 200% ka adha */
+    height: 100%;
+}
+
+.factory-track img {
+    width: 50%;
+    height: 100%;
+    /* object-fit: cover; */
+}
+
+.f-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+/* Navigation Buttons */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 100;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.slider-btn:hover {
+    background: #77e0a4;
+    /* Geeta Shakti theme color */
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.factory-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+    /* Isse arrows click ho payenge */
+}
+
+/* Right Hand Side Movement Logic */
+@keyframes slideRight {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.factory-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    pointer-events: none;
+    /* Mouse effect rokne ke liye */
+}
+
+.factory-overlay h2 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* --- 3. Hero Banner --- */
+.hero-banner {
+    background-color: #d4f8d4;
+    width: 100%;
+    min-height: 450px;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #0b7038;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero-image img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="geeta.html">
+                    <img src="/images/logo.jpeg" alt="Geeta Shakti" class="site-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="geeta.html">Home</a></li>
+                    <li><a href="products-section.html">Products</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                    <li><a href="track.html">Track Order</a></li>
+                    <li><a href="login-registration.html">Login/Register</a></li>
+
+
+                </ul>
+            </nav>
+            <!-- Navigation search bar etc -->
+            <div class="header-right">
+                <div class="nav-icons">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search..." style="display:none;">
+                        <a href="javascript:void(0)" onclick="toggleSearch()">
+                            <img src="assets/search-interface-symbol.png" alt="Search" class="custom-icon">
+                        </a>
+                    </div>
+
+                    <a href="profile.html">
+                        <img src="assets/user.png" alt="User" class="custom-icon">
+                    </a>
+
+                    <a href="wishlist.html" class="icon-badge">
+                        <img src="assets/heart.png" alt="Wishlist" class="custom-icon">
+                        <span id="wishCount">0</span>
+                    </a>
+
+                    <a href="cart.html" class="icon-badge">
+                        <img src="assets/add-to-cart.png" alt="Cart" class="custom-icon">
+                        <span id="cartCount">0</span>
+                    </a>
+
+                    <div class="hamburger" id="open-menu" onclick="toggleMenu()">
+                        <img src="assets/menu.png" alt="Menu" class="custom-icon">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Responsive on mobile -->
+    <div class="mobile-side-menu" id="mobile-nav">
+        <div class="close-btn" id="close-menu">&times;</div>
+        <ul class="mobile-links">
+            <li><a href="geeta.html">Home</a></li>
+            <li><a href="products-section.html">Products</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="login-registration.html">Login/Register</a></li>
+
+        </ul>
+    </div>
+
+    <div class="menu-overlay" id="overlay"></div>
+
+    <!-- google map with form submision -->
+
+    <section class="contact-split-section">
+        <div class="split-wrapper">
+
+            <div class="split-box left-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.870425501838!2d77.2273210150826!3d28.6129120121111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2dab969905d%3A0xd63f58a35e4e8910!2sIndia%20Gate!5e0!3m2!1sen!2sin!4v1643621456789!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="split-box right-form">
+                <div class="form-content">
+                    <h2>Contact Us</h2>
+                    <form>
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Message" rows="4"></textarea>
+                        <button type="submit" class="split-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact-us page code Starting From here -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Contact us</h2>
+                <p>Mobile: 99903 37225</p>
+                <p>
+                    A-30, Kotla Vihar Phase-1, <br />
+                    Nangloi-Najafgarh, New Delhi - 141
+                </p>
+                <p><strong>Phone:</strong> +91 99903 37225</p>
+                <p><strong>Email:</strong> info@geetashakti.com</p>
+            </div>
+            <div class="contact-image">
+                <img src="images/address (2).jpeg" alt="Contact Us" />
+            </div>
+        </div>
+    </section>
+
+    </section>
+    <!-- footer menu -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Geeta Shakti Ayurveda</h3>
+                <p class="footer-about">
+                    Geeta Shakti Ayurveda Sugar Capsules help support healthy blood sugar levels naturally,
+                    improve glucose metabolism, and promote overall well-being using trusted Ayurvedic herbs.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="refund-policy">Refund and Returns Policy</a></li>
+                    <li><a href="terms-conditions">Terms and Conditions</a></li>
+                    <li><a href="contact-us.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="login-registration.html">My account</a></li>
+                    <li><a href="track-order">Track Order</a></li>
+                    <li><a href="shop">Shop</a></li>
+                    <li><a href="orders">Orders</a></li>
+                    <li><a href="downloads">Downloads</a></li>
+                    <li><a href="lost-password">Lost password</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="capsule">Capsule</a></li>
+                    <li><a href="powder">Powder</a></li>
+                    <li><a href="gel">Gel</a></li>
+                    <li><a href="oil.html">Oil</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer title -->
+        <div class="footer-bottom">
+            <hr>
+            <p>Copyright © 2026 High Digi Tech All Rights Reserved</p>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">↑</a>
+    <script src="geeta.js"></script>
+
+</body>
+
+</html>

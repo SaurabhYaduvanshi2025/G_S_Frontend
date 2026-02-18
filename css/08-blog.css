@@ -1,0 +1,161 @@
+/* Blog page css With Grid Text */
+/* --- GLOBAL BLOG WRAPPER --- */
+.gs-blog-master-wrapper {
+    display: block !important;
+    width: 100%;
+    background-color: #f9fbf9;
+    clear: both;
+    padding: 60px 0;
+}
+
+.gs-blog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.gs-blog-page-title {
+    text-align: center;
+    color: #1e4e18;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+/* --- GRID LAYOUT LOGIC --- */
+.gs-blog-grid-layout {
+    display: grid;
+    /* Grid setting: 2 Columns (Left 70%, Right 30%) */
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Blog Post Card */
+.gs-blog-premium-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.gs-blog-img-box img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.gs-blog-content-box {
+    padding: 30px;
+}
+
+.gs-blog-meta-info {
+    display: flex;
+    gap: 25px;
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.gs-blog-title {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Comment Box */
+.gs-blog-comment-area {
+    margin-top: 40px;
+    border-top: 2px dashed #f0f0f0;
+    padding-top: 25px;
+}
+
+.gs-blog-comment-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.gs-blog-post-btn {
+    background: #1e4e18;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- SIDEBAR WIDGETS --- */
+.gs-blog-widget {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.gs-blog-search-box {
+    display: flex;
+    margin-top: 15px;
+}
+
+.gs-blog-search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px 0 0 8px;
+}
+
+.gs-blog-search-box button {
+    background: #1e4e18;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    border-radius: 0 8px 8px 0;
+}
+
+.gs-blog-recent-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.gs-blog-recent-list li {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.gs-blog-recent-list img {
+    width: 65px;
+    height: 65px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.gs-recent-text a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    display: block;
+}
+
+.gs-recent-text span {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* --- RESPONSIVE LOGIC (Mobile) --- */
+@media (max-width: 992px) {
+    .gs-blog-grid-layout {
+        /* Mobile par columns ko ek ke niche ek kar do */
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Blog Css End Here */

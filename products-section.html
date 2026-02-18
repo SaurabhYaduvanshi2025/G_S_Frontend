@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products-Section</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="geeta.html">
+                    <img src="/images/logo.jpeg" alt="Geeta Shakti" class="site-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="geeta.html">Home</a></li>
+                    <li><a href="products-section.html">Products</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                    <li><a href="track.html">Track Order</a></li>
+                    <li><a href="login-registration.html">Login/Register</a></li>
+
+                </ul>
+            </nav>
+
+            <!-- Navigation search bar etc -->
+
+            <div class="header-right">
+                <div class="nav-icons">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search..." style="display:none;">
+                        <a href="javascript:void(0)" onclick="toggleSearch()">
+                            <img src="assets/search-interface-symbol.png" alt="Search" class="custom-icon">
+                        </a>
+                    </div>
+
+                    <a href="profile.html">
+                        <img src="assets/user.png" alt="User" class="custom-icon">
+                    </a>
+
+                    <a href="wishlist.html" class="icon-badge">
+                        <img src="assets/heart.png" alt="Wishlist" class="custom-icon">
+                        <span id="wishCount">0</span>
+                    </a>
+
+                    <a href="cart.html" class="icon-badge">
+                        <img src="assets/add-to-cart.png" alt="Cart" class="custom-icon">
+                        <span id="cartCount">0</span>
+                    </a>
+
+                    <div class="hamburger" id="open-menu" onclick="toggleMenu()">
+                        <img src="assets/menu.png" alt="Menu" class="custom-icon">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Responsive on mobile -->
+    <div class="mobile-side-menu" id="mobile-nav">
+        <div class="close-btn" id="close-menu">&times;</div>
+        <ul class="mobile-links">
+            <li><a href="geeta.html">Home</a></li>
+            <li><a href="products-section.html">Products</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="login-registration.html">Login/Register</a></li>
+
+        </ul>
+    </div>
+    <div class="menu-overlay" id="overlay"></div>
+    <!-- Products Sections    -->
+    <main class="container" id="products-section">
+        <h2 class="section-title">Our Ayurvedic Products</h2>
+        <div class="product-row">
+            <div class="product-card">
+                <span class="discount-badge">-17% Off</span>
+                <div class="img-wrapper">
+                    <img src="/images/shatavari.jpeg" alt="Ayurvedic Oil" />
+                </div>
+                <h3>Shatavari Capsules</h3>
+                <p>Geeta Shakti Ayurveda Sugar Capsules</p>
+                <p class="price">₹414 <span class="old-price">₹499</span></p>
+                <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="discount-badge">-17% Off</span>
+                <div class="img-wrapper">
+                    <img src="/images/ashwagandha.jpeg" alt="Herbal Powder" />
+                </div>
+                <h3>Ashwagandha Capsules</h3>
+                <p>Geeta Shakti Ayurveda Sugar Capsules</p>
+                <p class="price">₹248 <span class="old-price">₹299</span></p>
+                <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="discount-badge">-17% Off</span>
+                <div class="img-wrapper">
+                    <img src="/images/giloycapsules.jpeg" alt="Capsule" />
+                </div>
+                <h3>Giloycapsules Capsules</h3>
+                <p>Geeta Shakti Ayurveda Sugar Capsules</p>
+                <p class="price">₹456 <span class="old-price">₹550</span></p>
+                <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+    <!-- footer menu -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Geeta Shakti Ayurveda</h3>
+                <p class="footer-about">
+                    Geeta Shakti Ayurveda Sugar Capsules help support healthy blood sugar levels naturally,
+                    improve glucose metabolism, and promote overall well-being using trusted Ayurvedic herbs.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="refund-policy">Refund and Returns Policy</a></li>
+                    <li><a href="terms-conditions">Terms and Conditions</a></li>
+                    <li><a href="contact-us.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="login-registration.html">My account</a></li>
+                    <li><a href="track-order">Track Order</a></li>
+                    <li><a href="shop">Shop</a></li>
+                    <li><a href="orders">Orders</a></li>
+                    <li><a href="downloads">Downloads</a></li>
+                    <li><a href="lost-password">Lost password</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="capsule">Capsule</a></li>
+                    <li><a href="powder">Powder</a></li>
+                    <li><a href="gel">Gel</a></li>
+                    <li><a href="oil.html">Oil</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer title -->
+        <div class="footer-bottom">
+            <hr>
+            <p>Copyright © 2026 High Digi Tech All Rights Reserved</p>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">↑</a>
+    <script src="geeta.js"></script>
+</body>
+
+</html>

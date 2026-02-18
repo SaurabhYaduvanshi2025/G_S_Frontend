@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us </title>
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="geeta.html">
+                    <img src="/images/logo.jpeg" alt="Geeta Shakti" class="site-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="geeta.html">Home</a></li>
+                    <li><a href="products-section.html">Products</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                    <li><a href="track.html">Track Order</a></li>
+                    <li><a href="login-registration.html">Login/Register</a></li>
+
+                </ul>
+            </nav>
+
+            <!-- Navigation search bar etc -->
+
+
+            <div class="header-right">
+                <div class="nav-icons">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search..." style="display:none;">
+                        <a href="javascript:void(0)" onclick="toggleSearch()">
+                            <img src="assets/search-interface-symbol.png" alt="Search" class="custom-icon">
+                        </a>
+                    </div>
+
+                    <a href="profile.html">
+                        <img src="assets/user.png" alt="User" class="custom-icon">
+                    </a>
+
+                    <a href="wishlist.html" class="icon-badge">
+                        <img src="assets/heart.png" alt="Wishlist" class="custom-icon">
+                        <span id="wishCount">0</span>
+                    </a>
+
+                    <a href="cart.html" class="icon-badge">
+                        <img src="assets/add-to-cart.png" alt="Cart" class="custom-icon">
+                        <span id="cartCount">0</span>
+                    </a>
+
+                    <div class="hamburger" id="open-menu" onclick="toggleMenu()">
+                        <img src="assets/menu.png" alt="Menu" class="custom-icon">
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </header>
+
+    <!-- Responsive on mobile -->
+    <div class="mobile-side-menu" id="mobile-nav">
+        <div class="close-btn" id="close-menu">&times;</div>
+        <ul class="mobile-links">
+            <li><a href="geeta.html">Home</a></li>
+            <li><a href="products-section.html">Products</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="login-registration.html">Login/Register</a></li>
+
+        </ul>
+    </div>
+
+    <div class="menu-overlay" id="overlay"></div>
+
+    <!-- About us page -->
+
+    <section class="reusable-about-section">
+        <div class="about-container">
+            <div class="about-flex-wrapper">
+
+                <div class="about-img-box">
+                    <img src="images/aboutus.jpeg" alt="About Geeta Shakti Ayurveda">
+                </div>
+
+                <div class="about-text-box">
+                    <span class="sub-title">Know More</span>
+                    <h2 class="main-title">Geeta Shakti Ayurveda</h2>
+                    <p class="description">
+                        Our mission is to make Ayurveda accessible, reliable, and effective for every household. We aim
+                        to empower people to live healthier lives through safe, natural, and result-oriented Ayurvedic
+                        solutions.
+
+                        Every product undergoes strict quality checks to ensure purity, potency, and safety before
+                        reaching you.
+
+                    </p>
+
+                    <div class="about-mini-features">
+                        <div class="mini-item">
+                            <strong>✔ 100% Pure</strong>
+                            <p>No Chemicals</p>
+                        </div>
+                        <div class="mini-item">
+                            <strong>✔ Lab Tested</strong>
+                            <p>Certified Quality</p>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="cta-button">Read Full Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="reusable-about-section mission-bg">
+        <div class="about-container">
+            <div class="about-flex-wrapper reverse">
+
+                <div class="about-img-box">
+                    <img src="images/aboutus2.jpeg" alt="Our Mission">
+                </div>
+
+                <div class="about-text-box">
+                    <span class="sub-title">Our Vision</span>
+                    <h2 class="main-title">Modern Science, Ancient Roots</h2>
+                    <p class="description">
+                        Geeta Shakti Ayurveda is an Indian Ayurvedic wellness brand focused on natural healing,
+                        preventive healthcare, and holistic well-being. Our formulations are inspired by classical
+                        Ayurvedic texts and supported by modern quality standards.
+
+                        We believe true health comes from balance — body, mind, and soul. That is why our products are
+                        crafted using authentic herbs, ethically sourced ingredients, and time-tested processes.
+
+
+                    </p>
+                    <ul class="mission-list">
+                        <li>🌿 Pure Herb Extraction</li>
+                        <li>🔬 Modern Lab Testing</li>
+                        <li>🤝 Community Support</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- footer menu -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Geeta Shakti Ayurveda</h3>
+                <p class="footer-about">
+                    Geeta Shakti Ayurveda Sugar Capsules help support healthy blood sugar levels naturally,
+                    improve glucose metabolism, and promote overall well-being using trusted Ayurvedic herbs.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="refund-policy">Refund and Returns Policy</a></li>
+                    <li><a href="terms-conditions">Terms and Conditions</a></li>
+                    <li><a href="contact-us.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="login-registration.html">My account</a></li>
+                    <li><a href="track-order">Track Order</a></li>
+                    <li><a href="shop">Shop</a></li>
+                    <li><a href="orders">Orders</a></li>
+                    <li><a href="downloads">Downloads</a></li>
+                    <li><a href="lost-password">Lost password</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="capsule">Capsule</a></li>
+                    <li><a href="powder">Powder</a></li>
+                    <li><a href="gel">Gel</a></li>
+                    <li><a href="oil.html">Oil</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer title -->
+        <div class="footer-bottom">
+            <hr>
+            <p>Copyright © 2026 High Digi Tech All Rights Reserved</p>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">↑</a>
+    <script src="geeta.js"></script>
+
+</body>
+
+</html>

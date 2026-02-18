@@ -1,0 +1,227 @@
+/* -- 2. Header Styling -- */
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-icons a {
+    color: #333;
+    font-size: 1.2rem;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+.icon-badge span {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #0b7038;
+    color: white;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.site-logo {
+    height: 80px;
+    width: auto;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu ul li {
+    margin: 0 20px;
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-menu ul li a:hover {
+    color: #0b7038;
+}
+
+#searchInput {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 5px;
+    outline: none;
+}
+
+/* Mobile Reponsive css */
+
+/* Desktop pe Hamburger chhupao */
+.hamburger {
+    display: none;
+    position: relative;
+    font-size: 24px;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+/* Mobile Side Menu Styling */
+
+.mobile-side-menu {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    /* Suruat mein screen ke bahar */
+    width: 280px;
+    height: 100vh;
+    background: #fff;
+    z-index: 1000;
+    transition: 0.4s ease;
+    padding: 20px;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-side-menu.active {
+    right: 0;
+    /* Click karne par andar aayega */
+}
+
+.close-btn {
+    font-size: 35px;
+    text-align: right;
+    cursor: pointer;
+    color: #333;
+}
+
+.mobile-links {
+    list-style: none;
+    margin-top: 30px;
+}
+
+.mobile-links li {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.mobile-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    display: block;
+}
+
+/* Overlay Background */
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 999;
+}
+
+.menu-overlay.active {
+    display: block;
+}
+
+/* Responsive Media Query  icon add to cart  and  search icon */
+
+@media (max-width: 768px) {
+
+    /* Menu links chhupao */
+    .nav-menu {
+        display: none;
+    }
+
+    /* Hamburger dikhao */
+    .hamburger {
+        display: flex !important;
+        /* Force display */
+        align-items: center;
+        cursor: pointer;
+    }
+
+    /* Saare icons ek line mein */
+    .nav-icons {
+        display: flex !important;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* PNG Icons size fix */
+    .custom-icon {
+        width: 22px !important;
+        height: 22px !important;
+        object-fit: contain;
+    }
+
+    /* Badge numbers size */
+    .icon-badge span {
+        font-size: 10px;
+        padding: 1px 4px;
+    }
+}
+
+/* Sabhi icons ko ek size mein lane ke liye */
+.nav-icons img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    /* Isse icon khichega (stretch) nahi */
+    vertical-align: middle;
+    /* Taaki text ke sath barabar dikhe */
+}
+
+/* Nav icons ke container ko barabar karne ke liye */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Badge (Cart/Heart) ko fix karne ke liye */
+.icon-badge {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.icon-badge span {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+    line-height: 1;
+}

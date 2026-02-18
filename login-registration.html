@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="geeta.html">
+                    <img src="/images/logo.jpeg" alt="Geeta Shakti" class="site-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="geeta.html">Home</a></li>
+                    <li><a href="products-section.html">Products</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                    <li><a href="track.html">Track Order</a></li>
+                    <li><a href="login-registration.html">Login/Register</a></li>
+
+
+                </ul>
+            </nav>
+
+            <!-- Navigation search bar etc -->
+
+
+            <div class="header-right">
+                <div class="nav-icons">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search..." style="display:none;">
+                        <a href="javascript:void(0)" onclick="toggleSearch()">
+                            <img src="assets/search-interface-symbol.png" alt="Search" class="custom-icon">
+                        </a>
+                    </div>
+
+                    <a href="profile.html">
+                        <img src="assets/user.png" alt="User" class="custom-icon">
+                    </a>
+
+                    <a href="wishlist.html" class="icon-badge">
+                        <img src="assets/heart.png" alt="Wishlist" class="custom-icon">
+                        <span id="wishCount">0</span>
+                    </a>
+
+                    <a href="cart.html" class="icon-badge">
+                        <img src="assets/add-to-cart.png" alt="Cart" class="custom-icon">
+                        <span id="cartCount">0</span>
+                    </a>
+
+                    <div class="hamburger" id="open-menu" onclick="toggleMenu()">
+                        <img src="assets/menu.png" alt="Menu" class="custom-icon">
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </header>
+
+    <!-- Responsive on mobile -->
+    <div class="mobile-side-menu" id="mobile-nav">
+        <div class="close-btn" id="close-menu">&times;</div>
+        <ul class="mobile-links">
+            <li><a href="geeta.html">Home</a></li>
+            <li><a href="products-section.html">Products</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="track.html">Track Order</a></li>
+            <li><a href="login-registration.html">Login/Register</a></li>
+
+
+
+        </ul>
+    </div>
+
+    <div class="menu-overlay" id="overlay"></div>
+
+    <!-- Form login and Registration -->
+
+
+    <main class="gs-auth-page-wrapper">
+        <div class="auth-card">
+            <div class="auth-tabs">
+                <button id="login-tab" class="active" onclick="switchTab('login')">Login</button>
+                <button id="reg-tab" onclick="switchTab('reg')">Register</button>
+            </div>
+
+            <form id="login-f" class="gs-form">
+                <h3>Welcome Back</h3>
+                <div class="f-group">
+                    <input type="email" name="u_email" placeholder="Email Address" required>
+                </div>
+                <div class="f-group">
+                    <input type="password" name="u_pass" placeholder="Password" required>
+                </div>
+                <button type="submit" class="f-btn">Login</button>
+            </form>
+
+            <form id="reg-f" class="gs-form hidden">
+                <h3>Create Account</h3>
+                <div class="f-group">
+                    <input type="text" name="f_name" placeholder="Full Name" required>
+                </div>
+                <div class="f-group">
+                    <input type="email" name="u_email" placeholder="Email Address" required>
+                </div>
+                <div class="f-group">
+                    <input type="tel" name="u_mobile" placeholder="Mobile Number" required>
+                </div>
+                <div class="f-group">
+                    <input type="password" name="u_pass" placeholder="Create Password" required>
+                </div>
+                <button type="submit" class="f-btn">Register Now</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/10-auth.js"></script>
+
+
+
+
+
+
+
+
+
+    <!-- footer menu -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Geeta Shakti Ayurveda</h3>
+                <p class="footer-about">
+                    Geeta Shakti Ayurveda Sugar Capsules help support healthy blood sugar levels naturally,
+                    improve glucose metabolism, and promote overall well-being using trusted Ayurvedic herbs.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="refund-policy">Refund and Returns Policy</a></li>
+                    <li><a href="terms-conditions">Terms and Conditions</a></li>
+                    <li><a href="contact-us.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="login-registration.html">My account</a></li>
+                    <li><a href="track-order">Track Order</a></li>
+                    <li><a href="shop">Shop</a></li>
+                    <li><a href="orders">Orders</a></li>
+                    <li><a href="downloads">Downloads</a></li>
+                    <li><a href="lost-password">Lost password</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="capsule">Capsule</a></li>
+                    <li><a href="powder">Powder</a></li>
+                    <li><a href="gel">Gel</a></li>
+                    <li><a href="oil.html">Oil</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- footer title -->
+        <div class="footer-bottom">
+            <hr>
+            <p>Copyright © 2026 High Digi Tech All Rights Reserved</p>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top">↑</a>
+    <script src="geeta.js"></script>
+
+</body>
+
+</html>

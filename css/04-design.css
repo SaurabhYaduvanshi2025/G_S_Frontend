@@ -1,0 +1,15 @@
+/* --- 4. Mid Section --- */
+.design-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.design-container img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+}

@@ -1,0 +1,115 @@
+/* 10-auth.css - Geeta Shakti Auth Page Styles */
+
+/* Main Wrapper - Ye aapke header aur footer ke beech ka area hai */
+.gs-auth-page-wrapper {
+    background-color: #f1f8f1;
+    /* Light Ayurvedic Green background */
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Auth Card - Safed dabba jisme form hai */
+.gs-auth-page-wrapper .auth-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border-bottom: 5px solid #2d5a27;
+}
+
+/* Tabs - Login aur Register buttons */
+.gs-auth-page-wrapper .auth-tabs {
+    display: flex;
+    background: #f9f9f9;
+    border-bottom: 1px solid #eee;
+}
+
+.gs-auth-page-wrapper .auth-tabs button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #777;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.gs-auth-page-wrapper .auth-tabs button.active {
+    background: #ffffff;
+    color: #2d5a27;
+    border-bottom: 3px solid #2d5a27;
+}
+
+/* Form Styling */
+.gs-auth-page-wrapper .gs-form {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.gs-auth-page-wrapper .gs-form.hidden {
+    display: none;
+    /* JS isse hide/show karega */
+}
+
+.gs-auth-page-wrapper .gs-form h3 {
+    text-align: center;
+    color: #2d5a27;
+    margin-bottom: 10px;
+}
+
+/* Input Fields */
+.gs-auth-page-wrapper .f-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    /* Padding se width na badhe isliye */
+    transition: 0.3s;
+}
+
+.gs-auth-page-wrapper .f-group input:focus {
+    border-color: #2d5a27;
+    box-shadow: 0 0 5px rgba(45, 90, 39, 0.2);
+}
+
+/* Main Button */
+.gs-auth-page-wrapper .f-btn {
+    background: #2d5a27;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.gs-auth-page-wrapper .f-btn:hover {
+    background: #1e3d1a;
+}
+
+/* Responsive View for Mobile */
+@media (max-width: 480px) {
+    .gs-auth-page-wrapper {
+        padding: 40px 15px;
+    }
+
+    .gs-auth-page-wrapper .gs-form {
+        padding: 20px;
+    }
+}
